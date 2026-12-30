@@ -1,0 +1,46 @@
+[
+  {
+    "manifest": "assets/src/project_62127.manifest",
+    "version": "62127",
+    "package_url": "https://mg-sea-cdnres.bighost.games/sea/android/",
+    "remote_manifest_url": "https://mg-sea-cdnres.bighost.games/sea/android/src/project_62127.manifest",
+    "remote_version_url": "https://mg-sea-cdnres.bighost.games/sea/android/src/version_62127.manifest",
+    "listed_assets": 52662,
+    "present_and_matching": 8436,
+    "missing_from_base_apk": 44226,
+    "missing_sample": [
+      "assets/activity/config.dfe2e.json",
+      "assets/activity/import/00/0002e3df-cf7c-447d-b627-98ad70baf954.7871f.json",
+      "assets/activity/import/00/00065387-8cda-4b6a-a9c1-49a37130bb6f.173b1.json",
+      "assets/activity/import/00/001e9d9d-d5e6-4e86-b5e8-39e1cd5565a4.281b4.json",
+      "assets/activity/import/00/00299148-3b75-4753-a11b-9c7a59927a3b.173b1.json",
+      "assets/activity/import/00/002bbc9c-4a74-46ed-8e60-791beb422b9b.7871f.json",
+      "assets/activity/import/00/0035f023-13a2-4f5f-a946-0dbf8bcf445f.12d54.json",
+      "assets/activity/import/00/003d4a04-a95f-492f-907b-e9019bd50a28.5ef4e.json",
+      "assets/activity/import/00/0048ddfa-b2dc-4a99-a7ba-9d087cf6d69e.132a0.json",
+      "assets/activity/import/00/005eb635-7102-4b07-829a-48503cca0e05.7871f.json",
+      "assets/activity/import/00/006012db-b047-48ed-85d6-bc739d3ca29c.7871f.json",
+      "assets/activity/import/00/00612e68-7cf2-499f-b86f-e1f934c13b90.d9c7d.json"
+    ],
+    "hash_or_size_mismatches": []
+  },
+  {
+    "manifest": "assets/src/project_small_62127.manifest",
+    "version": "62127",
+    "package_url": "https://mg-sea-cdnres.bighost.games/sea/android/",
+    "remote_manifest_url": "https://mg-sea-cdnres.bighost.games/sea/android/project_small_62127.manifest",
+    "remote_version_url": "https://mg-sea-cdnres.bighost.games/sea/android/version_small_62127.manifest",
+    "listed_assets": 8327,
+    "present_and_matching": 8321,
+    "missing_from_base_apk": 6,
+    "missing_sample": [
+      "assets/login/native/10/10d2f804-7a6c-46bc-8c3f-40f6c0e240dd.d674f/TT_Skip-E.ttf",
+      "assets/login/native/1b/1ba1a8fd-65bf-425e-8467-2ff5369ffe48.2b853/FZY4JW-sicilyx.ttf",
+      "assets/login/native/43/43d60c25-fdda-4945-b38c-d3e9a0638fd7.4371d/SweiGothicCJKsc-Bold.ttf",
+      "assets/login/native/7b/7b903d1a-ec90-46b8-a3ae-730336f318ff.e9158/TT_TelopMin-B.ttf",
+      "assets/login/native/ac/acafd1ac-1823-43b8-bdfb-590d5abe4986.d199a/FZCSJW-sicilyx.ttf",
+      "assets/login/native/b4/b40d5dfd-82e1-4e67-aeec-60ebdd809ad7.205f0/NotoSerifTC-Black.ttf"
+    ],
+    "hash_or_size_mismatches": []
+  }
+]

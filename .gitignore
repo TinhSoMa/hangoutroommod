@@ -1,0 +1,25 @@
+# Local tools and generated packages
+.tools/
+.thumbnails/
+*.apk
+*.apks
+*.aab
+*.dex
+*.so
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.password
+
+# Reverse-engineering outputs and extracted third-party game files
+reverse/**/build/
+reverse/**/extracted/
+reverse/**/decrypted/src/
+reverse/**/decrypted/decode-report.json
+reverse/**/file_inventory.json
+reverse/**/source.json
+reverse/**/notes/*.png
+reverse/**/notes/*.txt
+reverse/**/decrypted/assets/
+reverse/**/android/

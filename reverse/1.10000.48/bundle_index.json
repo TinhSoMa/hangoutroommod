@@ -1,0 +1,199 @@
+{
+  "bundle_count": 15,
+  "total_uuid_refs": 6737,
+  "total_path_refs": 4406,
+  "bundles": [
+    {
+      "bundle": "auctionHouse",
+      "path": "assets/assets/auctionHouse/config.078d5.json",
+      "paths": 117,
+      "uuids": 204,
+      "dependencies": [
+        "resources",
+        "login",
+        "internal"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "battle",
+      "path": "assets/assets/battle/config.8289d.json",
+      "paths": 398,
+      "uuids": 1594,
+      "dependencies": [
+        "internal",
+        "login",
+        "resources"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "guide",
+      "path": "assets/assets/guide/config.f12a3.json",
+      "paths": 322,
+      "uuids": 334,
+      "dependencies": [
+        "resources",
+        "login",
+        "internal"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "guild",
+      "path": "assets/assets/guild/config.e75a4.json",
+      "paths": 215,
+      "uuids": 251,
+      "dependencies": [
+        "resources",
+        "login",
+        "internal"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "hangup",
+      "path": "assets/assets/hangup/config.7d5b9.json",
+      "paths": 640,
+      "uuids": 1089,
+      "dependencies": [
+        "resources",
+        "internal",
+        "login"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "internal",
+      "path": "assets/assets/internal/config.2c377.json",
+      "paths": 17,
+      "uuids": 18,
+      "dependencies": [],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "login",
+      "path": "assets/assets/login/config.11778.json",
+      "paths": 317,
+      "uuids": 336,
+      "dependencies": [
+        "internal"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "main",
+      "path": "assets/assets/main/config.48e0d.json",
+      "paths": 0,
+      "uuids": 27,
+      "dependencies": [
+        "internal",
+        "login"
+      ],
+      "scenes": {
+        "db://assets/scene/campGVGMapEditor.fire": 5,
+        "db://assets/scene/ghostWarMapEditor.fire": 8,
+        "db://assets/scene/main[Persist].fire": 9,
+        "db://assets/scene/mapEditor.fire": 1
+      },
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "miniGame",
+      "path": "assets/assets/miniGame/config.3314f.json",
+      "paths": 67,
+      "uuids": 82,
+      "dependencies": [
+        "resources",
+        "login",
+        "internal"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "mount",
+      "path": "assets/assets/mount/config.30ddd.json",
+      "paths": 6,
+      "uuids": 19,
+      "dependencies": [
+        "resources",
+        "login",
+        "internal"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "password",
+      "path": "assets/assets/password/config.09bbd.json",
+      "paths": 2,
+      "uuids": 6,
+      "dependencies": [
+        "resources",
+        "login",
+        "internal"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "rechargeShop",
+      "path": "assets/assets/rechargeShop/config.c32e7.json",
+      "paths": 226,
+      "uuids": 244,
+      "dependencies": [
+        "resources",
+        "login",
+        "internal"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "resources",
+      "path": "assets/assets/resources/config.4e0b2.json",
+      "paths": 1538,
+      "uuids": 1729,
+      "dependencies": [
+        "login",
+        "internal"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "summon",
+      "path": "assets/assets/summon/config.c3dbe.json",
+      "paths": 179,
+      "uuids": 270,
+      "dependencies": [
+        "login",
+        "resources",
+        "internal"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    },
+    {
+      "bundle": "towerDefense",
+      "path": "assets/assets/towerDefense/config.d41b5.json",
+      "paths": 362,
+      "uuids": 534,
+      "dependencies": [
+        "resources",
+        "login",
+        "internal"
+      ],
+      "scenes": {},
+      "encrypted_flag": true
+    }
+  ]
+}
